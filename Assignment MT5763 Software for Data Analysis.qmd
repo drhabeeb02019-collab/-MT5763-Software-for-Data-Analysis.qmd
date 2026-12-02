@@ -1,0 +1,57 @@
+---
+title: "MT5763: Software for Data Analysis Real-Time Earthquake Monitoring Dashboard Using R Shiny"
+author: "Habibur Rahman Niazi_250001340"
+format: html
+editor: visual
+---
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+
+## Running Code
+
+When you click the **Render** button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
+
+```{r}
+1 + 1
+```
+
+You can add options to executable code like this
+
+```{r}
+#| echo: false
+2 * 2
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).
+
+**Introduction:**
+
+The application will retrieve earthquake information from the United States Geological Survey(USGS) earthquake hazards program. Earthquake occur daily across the world and can have significant impact on communities and infrastructure. Monitoring is important for understanding seismic hazards and improving public awareness.The aim of this project is to develop and interactive Shiny application to retrieves real time earthquake information from the USGS earthquake hazard program API which allowed to the user to explore earthquake characteristics including magnitude, depth, location and occurrence.
+
+**Data Source:**
+
+This project uses earthquake data obtained from the united states geological survey(USGS) earthquake hazards program. The initial dataset is ; 2.5_day.csv, contains 48 earthquake observation and 22 variables. The application access real time earthquake information through the USGS API. [[https://Latest Eartquakes]{.underline} ](https://www.bing.com/search?q=%2bhttps%3a%2f%2fLatest+Eartquakes&filters=rcrse%3a%221%22&FORM=RCRE)
+
+**Application Design and Implementation:**
+
+The application is displaying ; to develop using R Shiny and leaflet. The dashboard retrieves live earthquake data from USGS API and provides the following features:
+
+Display of real time earthquake information, interactive global map, earthquake magnitude information, depth information, geographical location and coordinates , date and time of occurrence, refresh , download and updates button.
+
+**Result:**
+
+This data is containing earthquake observations from the USGS. It shows total 48 earthquake records, 22 variables, each row represents one depth, mag and place. It shows earthquake magnitude 2.5 to 5.0, mean 3.82 and median 4.0. Earthquake depth 1.26 km to 576.38 km , mean of depth 49.98 , median 10.1 km and the depth range is 1.26 to 576.38 km.
+
+**Declaration:**
+
+I declare that parts of this submission incorporate contributions from GenAI software and that the use of GenAI aligns with acceptable use as outlined in University policy and in the module and assignment guidance and is consistent with good academic practice
+
+**Conclusion:**
+
+This project developed a real time earthquake monitoring dataset using R Shiny and data from the USGS earthquake hazards program. The application retrieves live earthquake data and presents the informaiton through the map and data interface. It is easy to view earthquake events, refresh , download. The project demonstrates interactive visualization, integration of APIs and software development practices using R,Shiny and GitHub
+
+![](images/clipboard-1257838268.png){width="381"}
+
+![](images/clipboard-3674486073.jpeg){width="391"}
